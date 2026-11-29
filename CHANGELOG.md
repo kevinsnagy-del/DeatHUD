@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.14
+- Needs Mod Drive 9000 1.6.0.
+- A tracked mushroom counts every one in your bag.
+
 ## 1.1.13
 - Needs Mod Drive 9000 1.5.0.
 - **Co-op:** teammates are no longer counted as enemies in the floor's enemy count.
