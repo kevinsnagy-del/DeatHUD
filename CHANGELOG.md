@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.15
+- Supports the LET IT DIE update of 1 December 2026 (game 5.0.7). Needs Mod Drive 9000 1.7.0.
+
 ## 1.1.14
 - Needs Mod Drive 9000 1.6.0.
 - A tracked mushroom counts every one in your bag.
