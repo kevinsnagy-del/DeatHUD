@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.16
+- Needs Mod Drive 9000 1.7.0.
+- **Floor counts keep counting with a menu open, the map hidden or under FOG OF WAR** (POSTMORTEM's escalator and elevator locks read them), and an enemy that vanished as it died is no longer counted alive.
+- **POSTMORTEM's FOG OF WAR pact now hides DeatHUD's map too.** The corner map still showed while the floor panel was on, and holding the map button still opened the full-screen map -- under the pact neither appears now.
+
 ## 1.1.15
 - Supports the LET IT DIE update of 1 December 2026 (game 5.0.7). Needs Mod Drive 9000 1.7.0.
 
