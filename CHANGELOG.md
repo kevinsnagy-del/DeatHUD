@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.19
+- **The minimap keeps its size on a new floor.** Arriving could count as a press of the map button, which hid the map when it was set to big.
+- The minimap could stay away for the rest of the session when a floor took long to load. It now keeps trying.
+
 ## 1.1.18
 - Needs Mod Drive 9000 1.8.1.
 - Code clean-up, no new features.
