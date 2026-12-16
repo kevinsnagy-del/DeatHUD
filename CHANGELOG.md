@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.18
+- Needs Mod Drive 9000 1.8.1.
+- Code clean-up, no new features.
+
 ## 1.1.17
 - Supports the LET IT DIE update of 14 December 2026 (game 5.0.8). Needs Mod Drive 9000 1.8.0.
 
