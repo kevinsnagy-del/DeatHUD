@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.20
+- Needs Mod Drive 9000 1.8.3.
+- **Tracked recipes are kept for each save.** The normal game and POSTMORTEM overwrote each other's list.
+- The Recipe tracker has its own page again, with the switch and "untrack all".
+- **The minimap comes back after a floor change** with the full map open.
+- Your HUD layout and map colours are always used on a new floor.
+- The rotating minimap follows the right camera after going back to the title or joining a party.
+
 ## 1.1.19
 - **The minimap keeps its size on a new floor.** Arriving could count as a press of the map button, which hid the map when it was set to big.
 - The minimap could stay away for the rest of the session when a floor took long to load. It now keeps trying.
