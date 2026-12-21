@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.21
+- Needs Mod Drive 9000 1.8.5.
+- **The Recipe tracker follows every change of a recipe's materials,** also when only the kind or the amount changes.
+- Looking at a recipe can no longer start its research by accident.
+
 ## 1.1.20
 - Needs Mod Drive 9000 1.8.3.
 - **Tracked recipes are kept for each save.** The normal game and POSTMORTEM overwrote each other's list.
