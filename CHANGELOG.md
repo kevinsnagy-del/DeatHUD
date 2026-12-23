@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.1.22
+- Needs Mod Drive 9000 1.8.7.
+- **The minimap keeps the size you chose** after a restart.
+- In a POSTMORTEM run the explored share is the one the floor reward asks for.
+- The explored share is counted with the map hidden too.
+- **Your layout and your tracked recipes are safe** when another program holds their file while the game starts.
+- Recipes you track in the normal game no longer turn up in POSTMORTEM.
+- The example effects of the layout page no longer give you real ones.
+- Resetting a row puts back everything it changed.
+- The decal page and the moved HUD parts are only put back while they are still the same ones. This could damage the game's memory after a loading screen.
+
 ## 1.1.21
 - Needs Mod Drive 9000 1.8.5.
 - **The Recipe tracker follows every change of a recipe's materials,** also when only the kind or the amount changes.
