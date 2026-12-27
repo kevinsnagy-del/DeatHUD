@@ -24,6 +24,9 @@ Every HUD element can be set on its own: the **left weapon slot**, the **right w
 - **Status effects:** a preview, to place them without waiting for a real one.
 - **Reset** any element, or everything at once.
 
+### Hide the gameplay HUD
+- One switch hides the minimap, health bars, weapon and item slots and the rest of the gameplay HUD. Menus still work as usual.
+
 ### Messages
 - The **message and currency pop-ups** can be moved or hidden, with example messages to preview the placement.
 - The **DH Express Pass** can show in the pause menu (the original), in the DH Service menu at a position you choose, or be hidden.
