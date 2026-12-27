@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.23
+- Needs Mod Drive 9000 1.8.8.
+- **Hide the gameplay HUD** with one switch: health bars, minimap, weapon and item slots. Menus and questions still show.
+- "Enemies defeated" no longer counts the skeletons Goto-9 still keeps inside, and the minimap does not show them.
+- D-pad Down in the reward chooser no longer changes the minimap, and always picks the weapon slot.
+
 ## 1.1.22
 - Needs Mod Drive 9000 1.8.7.
 - **The minimap keeps the size you chose** after a restart.
