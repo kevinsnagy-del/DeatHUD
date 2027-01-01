@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.24
+- Needs Mod Drive 9000 1.9.0.
+- The colour of the rage gauge steps back while another mod uses the gauge for something of its own.
+
 ## 1.1.23
 - Needs Mod Drive 9000 1.8.8.
 - **Hide the gameplay HUD** with one switch: health bars, minimap, weapon and item slots. Menus and questions still show.
