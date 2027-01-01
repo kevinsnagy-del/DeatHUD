@@ -5,7 +5,7 @@ A HUD and minimap plug-in for **LET IT DIE**, built on [Mod Drive 9000](https://
 ## Features
 
 ### Minimap
-- **Always there:** the minimap builds its own area map as you explore, so you no longer have to open the area map first.
+- **Draws itself:** the minimap builds its own area map as you explore, so you no longer have to open the area map first. It can be switched off at any time.
 - **Two sizes:** a big map and a small map, each with its own size; the map button cycles between them.
 - **Placement:** anchor it to any corner or edge, then fine-tune with X / Y offsets.
 - **Zoom**, and **rotate with the player** (or keep north up).
